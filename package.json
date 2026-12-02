@@ -1,0 +1,28 @@
+{  
+  "name": "basketball-standings-briefing-mcp-sportmicro",  
+  "version": "1.0.0",  
+  "description": "A focused MCP server for turning documented basketball standings results into concise, inspectable tool output.",  
+  "main": "index.js",  
+  "scripts": {    
+    "build": "tsc",    
+    "start": "node dist/index.js",    
+    "test": "jest --watch"  
+  },  
+  "dependencies": {    
+    "@modelcontextprotocol/sdk": "^1.0.0"  
+  },  
+  "devDependencies": {    
+    "@types/node": "^17.0.0",    
+    "typescript": "^4.0.0",    
+    "jest": "^27.0.0",    
+    "ts-jest": "^27.0.0"  
+  },  
+  "keywords": [    
+    "basketball",    
+    "MCP",    
+    "API",    
+    "sportmicro"  
+  ],  
+  "author": "<author_name>",  
+  "license": "MIT"  
+}
